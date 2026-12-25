@@ -35,8 +35,9 @@
 
 Try ThreatNexus without installing anything:
 
-> ### 👉 [**https://threat-nexus-three.vercel.app/**](https://threat-nexus-three.vercel.app/)
-> ### 👉 [**https://youtu.be/9EaSlPObmHY?si=xdkP49vu2Mm7gqvI/**(https://youtu.be/9EaSlPObmHY?si=xdkP49vu2Mm7gqvI)
+> ### 👉 **[Live Demo on Website](https://threat-nexus-three.vercel.app/)**
+> ### 👉 **[YouTube Demo Presentation](https://youtu.be/9EaSlPObmHY?si=xdkP49vu2Mm7gqvI)**
+> ### 👉 **[Blog Website](https://project-threatnexus-blog-by-mjaimanikanta.vercel.app/)**
 
 Hosted on [Vercel](https://vercel.com). Explore the graph explorer, incident timelines, chaos simulator, and the voice assistant directly in your browser.
 
