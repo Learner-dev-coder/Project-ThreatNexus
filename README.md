@@ -17,7 +17,7 @@
 [![Next.js](https://img.shields.io/badge/Frontend-Next.js%2016%20|%20React%2019-000000?style=for-the-badge&logo=next.js)](frontend)
 [![Streamlit](https://img.shields.io/badge/Console-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit)](app.py)
 [![Docker](https://img.shields.io/badge/Deploy-Docker%20Ready-2496ED?style=for-the-badge&logo=docker)](Dockerfile)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENCE)
 
 **[🌐 Live Demo](https://threat-nexus-three.vercel.app/)** ·
 **[📖 Quickstart](#-quickstart)** ·
