@@ -1,0 +1,7 @@
+{
+    "python.analysis.extraPaths": [
+        "${workspaceFolder}\\.venv\\Lib\\site-packages",
+        "C:\\Users\\Dhruva\\AppData\\Local\\hermes\\hermes-agent\\venv\\Lib\\site-packages",
+        "."
+    ]
+}
