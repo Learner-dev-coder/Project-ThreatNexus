@@ -217,7 +217,7 @@ Available at `http://localhost:8501`.
 
 1. Fork or push this repository to GitHub.
 2. In Railway, click **New Project** → provision FalkorDB using the Docker image `falkordb/falkordb:latest`.
-3. Click **Add Service** → **GitHub Repo** and select `kharedhruva-tech/ai-agent`.
+3. Click **Add Service** → **GitHub Repo** and select `Learner-dev-coder/Project-ThreatNexus`.
 4. Add the environment variables:
 
    | Variable | Value |
