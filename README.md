@@ -140,7 +140,7 @@ flowchart TD
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/kharedhruva-tech/ai-agent.git
+git clone https://github.com/Learner-dev-coder/Project-ThreatNexus
 cd ai-agent
 pip install -r requirements.txt
 ```
