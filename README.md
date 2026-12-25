@@ -141,7 +141,7 @@ flowchart TD
 
 ```bash
 git clone https://github.com/Learner-dev-coder/Project-ThreatNexus
-cd ai-agent
+cd Project-ThreatNexus
 pip install -r requirements.txt
 ```
 
