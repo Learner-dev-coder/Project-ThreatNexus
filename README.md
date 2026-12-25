@@ -31,11 +31,12 @@
 
 ---
 
-## 🌐 Live Demo
+## 🌐 Live Demo and YouTube Demo
 
 Try ThreatNexus without installing anything:
 
 > ### 👉 [**https://threat-nexus-three.vercel.app/**](https://threat-nexus-three.vercel.app/)
+> ### 👉 [**https://youtu.be/9EaSlPObmHY?si=xdkP49vu2Mm7gqvI/**(https://youtu.be/9EaSlPObmHY?si=xdkP49vu2Mm7gqvI)
 
 Hosted on [Vercel](https://vercel.com). Explore the graph explorer, incident timelines, chaos simulator, and the voice assistant directly in your browser.
 
