@@ -25,7 +25,7 @@
 **[📖 Quickstart](#-quickstart)** ·
 **[🏗 Architecture](#-architecture)** ·
 **[🔌 API Reference](#-rest-api-reference)** ·
-**[☁️ Deployment](#-cloud-deployment)**
+**[☁️ Deployment](#-cloud-deployment)** .
 
 </div>
 
