@@ -20,7 +20,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENCE)
 
 **[🌐 Live Demo](https://threat-nexus-three.vercel.app/)** ·
-**[<img width="50" height="48" alt="CfcCreatorsforchangeGIFbyYouTube" src="https://github.com/user-attachments/assets/7aa1d1fd-3f92-4d89-85c9-66d552029aa1" />](https://youtu.be/9EaSlPObmHY?si=xdkP49vu2Mm7gqvI)**
+**[<img width="48" height="42" alt="CfcCreatorsforchangeGIFbyYouTube" src="https://github.com/user-attachments/assets/7aa1d1fd-3f92-4d89-85c9-66d552029aa1" />YouTube](https://youtu.be/9EaSlPObmHY?si=xdkP49vu2Mm7gqvI)**
 ]
 **[📖 Quickstart](#-quickstart)** ·
 **[🏗 Architecture](#-architecture)** ·
